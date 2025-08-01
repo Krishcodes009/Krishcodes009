@@ -29,8 +29,8 @@ I’m documenting everything step by step so I can look back one day and say:
 - 📫 Email:krishvivantelent1@gmail.com
 
 Thanks for stopping by — feel free to check in on my progress any time 👨‍💻--
-**Krishcodes009/Krishcodes009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Krishcodes009/Krishcodes009** 
 
-Here are some ideas to get you started:
+
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Krishcodes009)](https://github.com/anuraghazra/github-readme-stats)
 .
