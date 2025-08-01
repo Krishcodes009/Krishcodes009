@@ -24,7 +24,7 @@ I’m documenting everything step by step so I can look back one day and say:
 **“Yeah, I built this from zero.”**
 
 ## 📬 Connect with Me
-- 📸 Instagram: <img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/b2bbf1ce-8828-4361-930c-6e098be8f8fc" />
+- 📸 Instagram: <https://www.instagram.com/krisshhh_0008/ />
 )
 - 📫 Email:krishvivantelent1@gmail.com
 
